@@ -2,11 +2,11 @@ En la arquitectura contemporánea, los materiales decorativos juegan un papel cl
 
 Gracias a su resistencia a la corrosión, su larga vida útil y su apariencia elegante, las láminas decorativas de acero inoxidable se utilizan ampliamente en hoteles, centros comerciales, edificios comerciales y proyectos de diseño interior de alto nivel.
 
-¿Qué son las Decorative Stainless Steel Sheets?
+## ¿Qué son las Decorative Stainless Steel Sheets?
 
 Las decorative stainless steel sheets son paneles de acero inoxidable diseñados especialmente para aplicaciones arquitectónicas y decorativas. A diferencia del acero inoxidable estándar utilizado en la industria, estos paneles se procesan con diferentes acabados superficiales que crean texturas, patrones y efectos visuales únicos.
 
-Algunos acabados populares incluyen:
+### Algunos acabados populares incluyen:
 
 Acero inoxidable espejo
 
@@ -26,18 +26,19 @@ https://es.ferosteel.com/decorative-stainless-steel-sheet
 
 Estos materiales no solo mejoran la apariencia del espacio, sino que también ofrecen excelente resistencia al desgaste, a la corrosión y requieren poco mantenimiento.
 
-Water Ripple Stainless Steel: Un diseño inspirado en el movimiento del agua
+## Water Ripple Stainless Steel: Un diseño inspirado en el movimiento del agua
 ![Water Ripple Stainless Steel](https://es.ferosteel.com/storage/uploads/images/202505/06/1746517300_j07ofnMKKU.jpg)
 
 Uno de los diseños más innovadores dentro del acero inoxidable decorativo es el Water Ripple Stainless Steel. Este tipo de lámina presenta un patrón tridimensional inspirado en las ondas del agua, creando efectos dinámicos de luz y profundidad en los espacios arquitectónicos.
 
 Este material se produce mediante un proceso especial de estampado que genera patrones de ondas en la superficie del acero inoxidable.
 
-Puedes conocer más sobre este diseño aquí:
+### Puedes conocer más sobre este diseño aquí:
 
 https://es.ferosteel.com/water-ripple-pattern
 
-Características principales:
+### Características principales:
+![water ripple stainless steel metal](https://es.ferosteel.com/storage/uploads/images/202206/13/1655111844_Euo2qm6ve2.jpg)
 
 Apariencia tridimensional y dinámica
 
@@ -113,7 +114,7 @@ Material reciclable y sostenible
 
 Estas características hacen que el acero inoxidable decorativo sea una solución ideal tanto para proyectos interiores como para ciertas aplicaciones exteriores protegidas.
 
-Conclusión
+## Conclusión
 
 Las decorative stainless steel sheets y los water ripple stainless steel panels están redefiniendo el diseño arquitectónico moderno. Gracias a su combinación de estética, resistencia y versatilidad, estos materiales permiten crear espacios únicos con efectos visuales dinámicos.
 
